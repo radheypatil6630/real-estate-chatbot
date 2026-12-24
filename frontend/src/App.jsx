@@ -38,7 +38,7 @@ function App() {
 
       if (!response.ok) {
         const text = await response.text();
-        console.error("Bad response : ", response.status, text);
+        console.error("Bad response:", response.status, text);
         throw new Error("Server error");
       }
 
